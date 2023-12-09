@@ -1,5 +1,9 @@
 # Descripcion
+- Estos complementos funcionan de forma modular, el principal es Call Vote Manager. Este siempre debe estar presente en el servidor.
+- La biblioteca Call Vote stock contiene funciones y variables que normalmente se usan en la mayoría de los complementos.
+- Los complementos adicionales no son obligatorios tenerlos en el servidor.
 
+***
 # Modulos
 
 ## Principal
