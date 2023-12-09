@@ -7,3 +7,4 @@
 
 * [Call Vote Kick Limit](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Kick-Limit) `[callvote_kicklimit.smx]`
 * [Call Vote Testing](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Testing) `[callvote_testing.smx]`
+* [Call Vote Bans](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Bans) `[callvote_bans.smx]`
