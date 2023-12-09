@@ -1,10 +1,16 @@
+# Descripcion
+
 # Modulos
 
 ## Principal
-* **[Call Vote Manager](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Manager)** `[callvote_manager.smx]`
+* [Call Vote Manager](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Manager) `[callvote_manager.smx]`
 
 ## Adicionales
 
 * [Call Vote Kick Limit](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Kick-Limit) `[callvote_kicklimit.smx]`
 * [Call Vote Testing](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Testing) `[callvote_testing.smx]`
 * [Call Vote Bans](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Bans) `[callvote_bans.smx]`
+
+***
+# Libreria
+* [Call Vote stock](https://github.com/lechuga16/callvote_manager/wiki/Call-Vote-Stock) `[callvote_stock.inc]`
